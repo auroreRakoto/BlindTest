@@ -1,0 +1,1413 @@
+{
+  "artists": [
+    {
+      "source": "Adele",
+      "category": "Music",
+      "musicName": [
+        "Hello",
+        "Rolling in the Deep"
+      ],
+      "imageName": "Adele.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Ariana Grande",
+      "category": "Music",
+      "musicName": [
+        "thank u, next",
+        "Into You"
+      ],
+      "imageName": "ArianaGrande.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Taylor Swift",
+      "category": "Music",
+      "musicName": [
+        "Shake It Off",
+        "Blank Space"
+      ],
+      "imageName": "TaylorSwift.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Billie Eilish",
+      "category": "Music",
+      "musicName": "bad guy",
+      "imageName": "BillieEilish.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Dua Lipa",
+      "category": "Music",
+      "musicName": "Levitating",
+      "imageName": "DuaLipa.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Rihanna",
+      "category": "Music",
+      "musicName": "Diamonds",
+      "imageName": "Rihanna.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Beyoncé",
+      "category": "Music",
+      "musicName": "Halo",
+      "imageName": "Beyonc.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Lady Gaga",
+      "category": "Music",
+      "musicName": "Bad Romance",
+      "imageName": "LadyGaga.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Katy Perry",
+      "category": "Music",
+      "musicName": "Firework",
+      "imageName": "KatyPerry.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Madonna",
+      "category": "Music",
+      "musicName": "Like a Prayer",
+      "imageName": "Madonna.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Whitney Houston",
+      "category": "Music",
+      "musicName": "I Will Always Love You",
+      "imageName": "WhitneyHouston.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Mariah Carey",
+      "category": "Music",
+      "musicName": "All I Want for Christmas Is You",
+      "imageName": "MariahCarey.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Celine Dion",
+      "category": "Music",
+      "musicName": "My Heart Will Go On",
+      "imageName": "CelineDion.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Britney Spears",
+      "category": "Music",
+      "musicName": "Toxic",
+      "imageName": "BritneySpears.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Christina Aguilera",
+      "category": "Music",
+      "musicName": "Beautiful",
+      "imageName": "ChristinaAguilera.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Janet Jackson",
+      "category": "Music",
+      "musicName": "Together Again",
+      "imageName": "JanetJackson.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Tina Turner",
+      "category": "Music",
+      "musicName": "The Best",
+      "imageName": "TinaTurner.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Cher",
+      "category": "Music",
+      "musicName": "Believe",
+      "imageName": "Cher.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Dolly Parton",
+      "category": "Music",
+      "musicName": "Jolene",
+      "imageName": "DollyParton.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Shania Twain",
+      "category": "Music",
+      "musicName": "Man! I Feel Like a Woman!",
+      "imageName": "ShaniaTwain.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Miley Cyrus",
+      "category": "Music",
+      "musicName": "Flowers",
+      "imageName": "MileyCyrus.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Selena Gomez",
+      "category": "Music",
+      "musicName": "Lose You to Love Me",
+      "imageName": "SelenaGomez.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Demi Lovato",
+      "category": "Music",
+      "musicName": "Heart Attack",
+      "imageName": "DemiLovato.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Olivia Rodrigo",
+      "category": "Music",
+      "musicName": "drivers license",
+      "imageName": "OliviaRodrigo.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Sabrina Carpenter",
+      "category": "Music",
+      "musicName": "Espresso",
+      "imageName": "SabrinaCarpenter.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Doja Cat",
+      "category": "Music",
+      "musicName": "Say So",
+      "imageName": "DojaCat.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Nicki Minaj",
+      "category": "Music",
+      "musicName": "Super Bass",
+      "imageName": "NickiMinaj.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Cardi B",
+      "category": "Music",
+      "musicName": "Bodak Yellow",
+      "imageName": "CardiB.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Lizzo",
+      "category": "Music",
+      "musicName": "Truth Hurts",
+      "imageName": "Lizzo.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "SZA",
+      "category": "Music",
+      "musicName": "Kill Bill",
+      "imageName": "SZA.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Alicia Keys",
+      "category": "Music",
+      "musicName": "Fallin'",
+      "imageName": "AliciaKeys.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "P!nk",
+      "category": "Music",
+      "musicName": "So What",
+      "imageName": "PNk.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Kelly Clarkson",
+      "category": "Music",
+      "musicName": "Since U Been Gone",
+      "imageName": "KellyClarkson.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Avril Lavigne",
+      "category": "Music",
+      "musicName": "Complicated",
+      "imageName": "AvrilLavigne.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Gwen Stefani",
+      "category": "Music",
+      "musicName": "Hollaback Girl",
+      "imageName": "GwenStefani.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Fergie",
+      "category": "Music",
+      "musicName": "Big Girls Don't Cry",
+      "imageName": "Fergie.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Nelly Furtado",
+      "category": "Music",
+      "musicName": "Maneater",
+      "imageName": "NellyFurtado.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Alanis Morissette",
+      "category": "Music",
+      "musicName": "Ironic",
+      "imageName": "AlanisMorissette.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Norah Jones",
+      "category": "Music",
+      "musicName": "Don't Know Why",
+      "imageName": "NorahJones.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Amy Winehouse",
+      "category": "Music",
+      "musicName": "Rehab",
+      "imageName": "AmyWinehouse.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Florence Welch",
+      "category": "Music",
+      "musicName": "Dog Days Are Over",
+      "imageName": "FlorenceWelch.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Lana Del Rey",
+      "category": "Music",
+      "musicName": "Summertime Sadness",
+      "imageName": "LanaDelRey.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Halsey",
+      "category": "Music",
+      "musicName": "Without Me",
+      "imageName": "Halsey.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Lorde",
+      "category": "Music",
+      "musicName": "Royals",
+      "imageName": "Lorde.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Ellie Goulding",
+      "category": "Music",
+      "musicName": "Love Me Like You Do",
+      "imageName": "EllieGoulding.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Jessie J",
+      "category": "Music",
+      "musicName": "Price Tag",
+      "imageName": "JessieJ.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Rita Ora",
+      "category": "Music",
+      "musicName": "Anywhere",
+      "imageName": "RitaOra.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Anne-Marie",
+      "category": "Music",
+      "musicName": "2002",
+      "imageName": "AnneMarie.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Bebe Rexha",
+      "category": "Music",
+      "musicName": "Meant to Be",
+      "imageName": "BebeRexha.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Tove Lo",
+      "category": "Music",
+      "musicName": "Habits",
+      "imageName": "ToveLo.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Charli XCX",
+      "category": "Music",
+      "musicName": "Boom Clap",
+      "imageName": "CharliXCX.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Kesha",
+      "category": "Music",
+      "musicName": "Tik Tok",
+      "imageName": "Kesha.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Meghan Trainor",
+      "category": "Music",
+      "musicName": "All About That Bass",
+      "imageName": "MeghanTrainor.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Carly Rae Jepsen",
+      "category": "Music",
+      "musicName": "Call Me Maybe",
+      "imageName": "CarlyRaeJepsen.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Camila Cabello",
+      "category": "Music",
+      "musicName": "Havana",
+      "imageName": "CamilaCabello.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Normani",
+      "category": "Music",
+      "musicName": "Motivation",
+      "imageName": "Normani.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Tinashe",
+      "category": "Music",
+      "musicName": "2 On",
+      "imageName": "Tinashe.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Janelle Monae",
+      "category": "Music",
+      "musicName": "Make Me Feel",
+      "imageName": "JanelleMonae.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Solange",
+      "category": "Music",
+      "musicName": "Cranes in the Sky",
+      "imageName": "Solange.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Ciara",
+      "category": "Music",
+      "musicName": "Goodies",
+      "imageName": "Ciara.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Brandy",
+      "category": "Music",
+      "musicName": "The Boy Is Mine",
+      "imageName": "Brandy.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Monica",
+      "category": "Music",
+      "musicName": "Angel of Mine",
+      "imageName": "Monica.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Mary J. Blige",
+      "category": "Music",
+      "musicName": "Family Affair",
+      "imageName": "MaryJBlige.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Toni Braxton",
+      "category": "Music",
+      "musicName": "Un-Break My Heart",
+      "imageName": "ToniBraxton.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Anita Baker",
+      "category": "Music",
+      "musicName": "Sweet Love",
+      "imageName": "AnitaBaker.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Diana Ross",
+      "category": "Music",
+      "musicName": "I'm Coming Out",
+      "imageName": "DianaRoss.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Aretha Franklin",
+      "category": "Music",
+      "musicName": "Respect",
+      "imageName": "ArethaFranklin.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Etta James",
+      "category": "Music",
+      "musicName": "At Last",
+      "imageName": "EttaJames.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Patti LaBelle",
+      "category": "Music",
+      "musicName": "Lady Marmalade",
+      "imageName": "PattiLaBelle.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Gladys Knight",
+      "category": "Music",
+      "musicName": "Midnight Train to Georgia",
+      "imageName": "GladysKnight.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Janis Joplin",
+      "category": "Music",
+      "musicName": "Piece of My Heart",
+      "imageName": "JanisJoplin.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Stevie Nicks",
+      "category": "Music",
+      "musicName": "Edge of Seventeen",
+      "imageName": "StevieNicks.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Cyndi Lauper",
+      "category": "Music",
+      "musicName": "Girls Just Want to Have Fun",
+      "imageName": "CyndiLauper.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Carole King",
+      "category": "Music",
+      "musicName": "It's Too Late",
+      "imageName": "CaroleKing.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Barbra Streisand",
+      "category": "Music",
+      "musicName": "Woman in Love",
+      "imageName": "BarbraStreisand.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Joni Mitchell",
+      "category": "Music",
+      "musicName": "Big Yellow Taxi",
+      "imageName": "JoniMitchell.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Joan Baez",
+      "category": "Music",
+      "musicName": "Diamonds & Rust",
+      "imageName": "JoanBaez.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Tracy Chapman",
+      "category": "Music",
+      "musicName": "Fast Car",
+      "imageName": "TracyChapman.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Sinead O'Connor",
+      "category": "Music",
+      "musicName": "Nothing Compares 2 U",
+      "imageName": "SineadOConnor.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Kate Bush",
+      "category": "Music",
+      "musicName": "Running Up That Hill",
+      "imageName": "KateBush.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Annie Lennox",
+      "category": "Music",
+      "musicName": "Walking on Broken Glass",
+      "imageName": "AnnieLennox.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Sade",
+      "category": "Music",
+      "musicName": "Smooth Operator",
+      "imageName": "Sade.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Enya",
+      "category": "Music",
+      "musicName": "Only Time",
+      "imageName": "Enya.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Sarah McLachlan",
+      "category": "Music",
+      "musicName": "Angel",
+      "imageName": "SarahMcLachlan.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Sheryl Crow",
+      "category": "Music",
+      "musicName": "All I Wanna Do",
+      "imageName": "SherylCrow.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Natalie Imbruglia",
+      "category": "Music",
+      "musicName": "Torn",
+      "imageName": "NatalieImbruglia.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "KT Tunstall",
+      "category": "Music",
+      "musicName": "Suddenly I See",
+      "imageName": "KTTunstall.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Dido",
+      "category": "Music",
+      "musicName": "White Flag",
+      "imageName": "Dido.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Leona Lewis",
+      "category": "Music",
+      "musicName": "Bleeding Love",
+      "imageName": "LeonaLewis.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Susan Boyle",
+      "category": "Music",
+      "musicName": "I Dreamed a Dream",
+      "imageName": "SusanBoyle.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Ed Sheeran",
+      "category": "Music",
+      "musicName": "Perfect",
+      "imageName": "EdSheeran.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "The Weeknd",
+      "category": "Music",
+      "musicName": "Blinding Lights",
+      "imageName": "TheWeeknd.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Bruno Mars",
+      "category": "Music",
+      "musicName": "Uptown Funk",
+      "imageName": "BrunoMars.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Justin Bieber",
+      "category": "Music",
+      "musicName": "Sorry",
+      "imageName": "JustinBieber.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Harry Styles",
+      "category": "Music",
+      "musicName": "As It Was",
+      "imageName": "HarryStyles.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Sam Smith",
+      "category": "Music",
+      "musicName": "Stay With Me",
+      "imageName": "SamSmith.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Shawn Mendes",
+      "category": "Music",
+      "musicName": "Stitches",
+      "imageName": "ShawnMendes.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Lewis Capaldi",
+      "category": "Music",
+      "musicName": "Someone You Loved",
+      "imageName": "LewisCapaldi.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "James Arthur",
+      "category": "Music",
+      "musicName": "Say You Won't Let Go",
+      "imageName": "JamesArthur.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Hozier",
+      "category": "Music",
+      "musicName": "Take Me to Church",
+      "imageName": "Hozier.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "George Ezra",
+      "category": "Music",
+      "musicName": "Shotgun",
+      "imageName": "GeorgeEzra.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Tom Odell",
+      "category": "Music",
+      "musicName": "Another Love",
+      "imageName": "TomOdell.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "James Bay",
+      "category": "Music",
+      "musicName": "Hold Back the River",
+      "imageName": "JamesBay.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Charlie Puth",
+      "category": "Music",
+      "musicName": "Attention",
+      "imageName": "CharliePuth.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "John Legend",
+      "category": "Music",
+      "musicName": "All of Me",
+      "imageName": "JohnLegend.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Jason Derulo",
+      "category": "Music",
+      "musicName": "Talk Dirty",
+      "imageName": "JasonDerulo.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Ne-Yo",
+      "category": "Music",
+      "musicName": "So Sick",
+      "imageName": "NeYo.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Chris Brown",
+      "category": "Music",
+      "musicName": "Forever",
+      "imageName": "ChrisBrown.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Usher",
+      "category": "Music",
+      "musicName": "Yeah!",
+      "imageName": "Usher.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Trey Songz",
+      "category": "Music",
+      "musicName": "Bottoms Up",
+      "imageName": "TreySongz.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Frank Ocean",
+      "category": "Music",
+      "musicName": "Thinkin Bout You",
+      "imageName": "FrankOcean.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Khalid",
+      "category": "Music",
+      "musicName": "Location",
+      "imageName": "Khalid.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Miguel",
+      "category": "Music",
+      "musicName": "Adorn",
+      "imageName": "Miguel.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "The Kid LAROI",
+      "category": "Music",
+      "musicName": "Stay",
+      "imageName": "TheKidLAROI.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Post Malone",
+      "category": "Music",
+      "musicName": "Circles",
+      "imageName": "PostMalone.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Drake",
+      "category": "Music",
+      "musicName": "God's Plan",
+      "imageName": "Drake.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Eminem",
+      "category": "Music",
+      "musicName": "Lose Yourself",
+      "imageName": "Eminem.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Kanye West",
+      "category": "Music",
+      "musicName": "Stronger",
+      "imageName": "KanyeWest.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Jay-Z",
+      "category": "Music",
+      "musicName": "Empire State of Mind",
+      "imageName": "JayZ.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Kendrick Lamar",
+      "category": "Music",
+      "musicName": "HUMBLE.",
+      "imageName": "KendrickLamar.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "J. Cole",
+      "category": "Music",
+      "musicName": "No Role Modelz",
+      "imageName": "JCole.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Lil Wayne",
+      "category": "Music",
+      "musicName": "Lollipop",
+      "imageName": "LilWayne.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Snoop Dogg",
+      "category": "Music",
+      "musicName": "Drop It Like It's Hot",
+      "imageName": "SnoopDogg.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Tupac Shakur",
+      "category": "Music",
+      "musicName": "California Love",
+      "imageName": "TupacShakur.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "The Notorious B.I.G.",
+      "category": "Music",
+      "musicName": "Juicy",
+      "imageName": "TheNotoriousBIG.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Nas",
+      "category": "Music",
+      "musicName": "N.Y. State of Mind",
+      "imageName": "Nas.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Ice Cube",
+      "category": "Music",
+      "musicName": "It Was a Good Day",
+      "imageName": "IceCube.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Dr. Dre",
+      "category": "Music",
+      "musicName": "Still D.R.E.",
+      "imageName": "DrDre.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "50 Cent",
+      "category": "Music",
+      "musicName": "In Da Club",
+      "imageName": "50Cent.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Travis Scott",
+      "category": "Music",
+      "musicName": "SICKO MODE",
+      "imageName": "TravisScott.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Future",
+      "category": "Music",
+      "musicName": "Mask Off",
+      "imageName": "Future.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Lil Nas X",
+      "category": "Music",
+      "musicName": "Old Town Road",
+      "imageName": "LilNasX.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Tyler, The Creator",
+      "category": "Music",
+      "musicName": "EARFQUAKE",
+      "imageName": "TylerTheCreator.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "A$AP Rocky",
+      "category": "Music",
+      "musicName": "Praise the Lord",
+      "imageName": "AAPRocky.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Childish Gambino",
+      "category": "Music",
+      "musicName": "This Is America",
+      "imageName": "ChildishGambino.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Macklemore",
+      "category": "Music",
+      "musicName": "Can't Hold Us",
+      "imageName": "Macklemore.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Pitbull",
+      "category": "Music",
+      "musicName": "Give Me Everything",
+      "imageName": "Pitbull.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Will Smith",
+      "category": "Music",
+      "musicName": "Gettin' Jiggy wit It",
+      "imageName": "WillSmith.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Sean Paul",
+      "category": "Music",
+      "musicName": "Temperature",
+      "imageName": "SeanPaul.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Craig David",
+      "category": "Music",
+      "musicName": "7 Days",
+      "imageName": "CraigDavid.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Michael Jackson",
+      "category": "Music",
+      "musicName": "Billie Jean",
+      "imageName": "MichaelJackson.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Prince",
+      "category": "Music",
+      "musicName": "Purple Rain",
+      "imageName": "Prince.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Stevie Wonder",
+      "category": "Music",
+      "musicName": "Superstition",
+      "imageName": "StevieWonder.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Lionel Richie",
+      "category": "Music",
+      "musicName": "Hello",
+      "imageName": "LionelRichie.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Elton John",
+      "category": "Music",
+      "musicName": "Rocket Man",
+      "imageName": "EltonJohn.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "George Michael",
+      "category": "Music",
+      "musicName": "Careless Whisper",
+      "imageName": "GeorgeMichael.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "David Bowie",
+      "category": "Music",
+      "musicName": "Heroes",
+      "imageName": "DavidBowie.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Freddie Mercury",
+      "category": "Music",
+      "musicName": "The Great Pretender",
+      "imageName": "FreddieMercury.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Paul McCartney",
+      "category": "Music",
+      "musicName": "Maybe I'm Amazed",
+      "imageName": "PaulMcCartney.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "John Lennon",
+      "category": "Music",
+      "musicName": "Imagine",
+      "imageName": "JohnLennon.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "George Harrison",
+      "category": "Music",
+      "musicName": "My Sweet Lord",
+      "imageName": "GeorgeHarrison.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Ringo Starr",
+      "category": "Music",
+      "musicName": "Photograph",
+      "imageName": "RingoStarr.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Mick Jagger",
+      "category": "Music",
+      "musicName": "Start Me Up",
+      "imageName": "MickJagger.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Rod Stewart",
+      "category": "Music",
+      "musicName": "Maggie May",
+      "imageName": "RodStewart.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Phil Collins",
+      "category": "Music",
+      "musicName": "In the Air Tonight",
+      "imageName": "PhilCollins.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Sting",
+      "category": "Music",
+      "musicName": "Englishman in New York",
+      "imageName": "Sting.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Billy Joel",
+      "category": "Music",
+      "musicName": "Piano Man",
+      "imageName": "BillyJoel.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Bruce Springsteen",
+      "category": "Music",
+      "musicName": "Dancing in the Dark",
+      "imageName": "BruceSpringsteen.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Bob Dylan",
+      "category": "Music",
+      "musicName": "Like a Rolling Stone",
+      "imageName": "BobDylan.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Neil Young",
+      "category": "Music",
+      "musicName": "Heart of Gold",
+      "imageName": "NeilYoung.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Paul Simon",
+      "category": "Music",
+      "musicName": "You Can Call Me Al",
+      "imageName": "PaulSimon.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Art Garfunkel",
+      "category": "Music",
+      "musicName": "Bright Eyes",
+      "imageName": "ArtGarfunkel.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Marvin Gaye",
+      "category": "Music",
+      "musicName": "What's Going On",
+      "imageName": "MarvinGaye.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Al Green",
+      "category": "Music",
+      "musicName": "Let's Stay Together",
+      "imageName": "AlGreen.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Otis Redding",
+      "category": "Music",
+      "musicName": "Sittin' On The Dock of the Bay",
+      "imageName": "OtisRedding.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "James Brown",
+      "category": "Music",
+      "musicName": "I Got You",
+      "imageName": "JamesBrown.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Ray Charles",
+      "category": "Music",
+      "musicName": "Hit the Road Jack",
+      "imageName": "RayCharles.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Frank Sinatra",
+      "category": "Music",
+      "musicName": "My Way",
+      "imageName": "FrankSinatra.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Dean Martin",
+      "category": "Music",
+      "musicName": "That's Amore",
+      "imageName": "DeanMartin.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Nat King Cole",
+      "category": "Music",
+      "musicName": "L-O-V-E",
+      "imageName": "NatKingCole.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Elvis Presley",
+      "category": "Music",
+      "musicName": "Can't Help Falling in Love",
+      "imageName": "ElvisPresley.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Chuck Berry",
+      "category": "Music",
+      "musicName": "Johnny B. Goode",
+      "imageName": "ChuckBerry.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Little Richard",
+      "category": "Music",
+      "musicName": "Tutti Frutti",
+      "imageName": "LittleRichard.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Buddy Holly",
+      "category": "Music",
+      "musicName": "Everyday",
+      "imageName": "BuddyHolly.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Roy Orbison",
+      "category": "Music",
+      "musicName": "Oh, Pretty Woman",
+      "imageName": "RoyOrbison.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Johnny Cash",
+      "category": "Music",
+      "musicName": "Ring of Fire",
+      "imageName": "JohnnyCash.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Willie Nelson",
+      "category": "Music",
+      "musicName": "On the Road Again",
+      "imageName": "WillieNelson.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Kenny Rogers",
+      "category": "Music",
+      "musicName": "The Gambler",
+      "imageName": "KennyRogers.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Garth Brooks",
+      "category": "Music",
+      "musicName": "Friends in Low Places",
+      "imageName": "GarthBrooks.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Luke Bryan",
+      "category": "Music",
+      "musicName": "Country Girl",
+      "imageName": "LukeBryan.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Blake Shelton",
+      "category": "Music",
+      "musicName": "God's Country",
+      "imageName": "BlakeShelton.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Keith Urban",
+      "category": "Music",
+      "musicName": "Blue Ain't Your Color",
+      "imageName": "KeithUrban.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Tim McGraw",
+      "category": "Music",
+      "musicName": "Live Like You Were Dying",
+      "imageName": "TimMcGraw.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Chris Stapleton",
+      "category": "Music",
+      "musicName": "Tennessee Whiskey",
+      "imageName": "ChrisStapleton.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Morgan Wallen",
+      "category": "Music",
+      "musicName": "Last Night",
+      "imageName": "MorganWallen.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Kane Brown",
+      "category": "Music",
+      "musicName": "Heaven",
+      "imageName": "KaneBrown.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Adam Levine",
+      "category": "Music",
+      "musicName": "Lost Stars",
+      "imageName": "AdamLevine.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Jon Bon Jovi",
+      "category": "Music",
+      "musicName": "Livin' on a Prayer",
+      "imageName": "JonBonJovi.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Steven Tyler",
+      "category": "Music",
+      "musicName": "Dream On",
+      "imageName": "StevenTyler.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Axl Rose",
+      "category": "Music",
+      "musicName": "Sweet Child O' Mine",
+      "imageName": "AxlRose.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Kurt Cobain",
+      "category": "Music",
+      "musicName": "Smells Like Teen Spirit",
+      "imageName": "KurtCobain.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Eddie Vedder",
+      "category": "Music",
+      "musicName": "Alive",
+      "imageName": "EddieVedder.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Chris Cornell",
+      "category": "Music",
+      "musicName": "Black Hole Sun",
+      "imageName": "ChrisCornell.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Chester Bennington",
+      "category": "Music",
+      "musicName": "In the End",
+      "imageName": "ChesterBennington.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Bono",
+      "category": "Music",
+      "musicName": "With or Without You",
+      "imageName": "Bono.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Thom Yorke",
+      "category": "Music",
+      "musicName": "Creep",
+      "imageName": "ThomYorke.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Liam Gallagher",
+      "category": "Music",
+      "musicName": "Wonderwall",
+      "imageName": "LiamGallagher.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Noel Gallagher",
+      "category": "Music",
+      "musicName": "Don't Look Back in Anger",
+      "imageName": "NoelGallagher.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Robbie Williams",
+      "category": "Music",
+      "musicName": "Angels",
+      "imageName": "RobbieWilliams.png",
+      "alreadyHave": false
+    },
+    {
+      "source": "Zayn",
+      "category": "Music",
+      "musicName": "Pillowtalk",
+      "imageName": "Zayn.png",
+      "alreadyHave": false
+    }
+  ]
+}

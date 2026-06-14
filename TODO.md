@@ -1,0 +1,3 @@
+# BlindTest
+
+- [ ] Remove anime girl

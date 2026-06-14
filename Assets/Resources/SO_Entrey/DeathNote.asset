@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23c2cdbeb002c77488df30f7217eb3ca, type: 3}
+  m_Name: DeathNote
+  m_EditorClassIdentifier: Assembly-CSharp::MusicEntry
+  audioFileName: DeathNote
+  audioFile: {fileID: 8300000, guid: 6234878af32e20a4e98fccaed8c70370, type: 3}
+  category: Anime
+  musicName: inconnu
+  authorName: inconnu
+  artworkName: Death Note
+  songID: 

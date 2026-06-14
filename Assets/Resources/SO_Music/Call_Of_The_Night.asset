@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 766b24bbf24b71a4b9d5289acee8dc46, type: 3}
+  m_Name: Call_Of_The_Night
+  m_EditorClassIdentifier: Assembly-CSharp::MusicPrefab
+  image: {fileID: 0}
+  music: {fileID: 8300000, guid: 113ea24cf7a0c714eb0060977c11201b, type: 3}
+  solution: Call Of The Night
+  description: whole music
+  playlist: 1

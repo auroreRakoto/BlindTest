@@ -1,0 +1,48 @@
+{
+    "Ariana Grande":
+    {
+        "entries":
+        [
+            {"links":[
+                {"link":"yt link a"},
+                {"link":"b"},
+                {"link":"c"}
+            ]
+            },
+            {"musicName":[
+                {"link":"into u"},
+                {"link":"music b"},
+                {"link":"music c"}
+            ]
+            },
+            {"author": null},
+            {"category":"Music"}
+        ]
+    },
+    "One Piece":
+    {
+        "entries":
+        [
+            {"source":"One Piece"},
+            {"links":[
+                {"link":"yt link a"},
+                {"link":"b"},
+                {"link":"c"}
+            ]
+            },
+            {"author":[
+                {"link":"music a"},
+                {"link":"music b"},
+                {"link":"music c"}
+            ]
+            },
+            {"musicName":[
+                {"link":"into u"},
+                {"link":"music b"},
+                {"link":"music c"}
+            ]
+            },
+            {"category":"Anime"}
+        ]
+    }
+}
